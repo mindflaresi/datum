@@ -1,0 +1,19 @@
+{
+  "name": "Datum",
+  "short_name": "Datum",
+  "description": "True-scale measurements and printable meshes from a phone.",
+  "id": "/datum/",
+  "start_url": "/datum/",
+  "scope": "/datum/",
+  "display": "standalone",
+  "background_color": "#101310",
+  "theme_color": "#101310",
+  "icons": [
+    {
+      "src": "/datum/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
